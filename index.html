@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Neha 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔐 PASSWORD SCREEN -->
+<div id="lockScreen">
+  <h2>🔐 Enter the Secret Password</h2>
+  <input type="password" id="passwordInput" placeholder="Password">
+  <button onclick="unlock()">Unlock 💝</button>
+  <p id="error"></p>
+</div>
+
+<!-- ⏳ COUNTDOWN -->
+<div id="countdown-section" class="hidden">
+  <h1>💫 Neha, something magical is coming…</h1>
+  <div id="timer"></div>
+</div>
+
+<!-- 🎉 BIRTHDAY SECTION -->
+<div id="birthday-section" class="hidden">
+
+  <div class="content">
+
+    <h1 class="wish">🎉 HAPPY BIRTHDAY NEHA 🎉</h1>
+
+    <p class="love-message">
+      Neha ❤️<br><br>
+      From the moment you came into my life, everything became brighter.<br>
+      Your smile is my peace, your voice is my comfort, and your love is my strength.<br><br>
+      On your birthday, and every day after, I promise to stand by you,
+      laugh with you, and love you more than yesterday.<br><br>
+      Happy Birthday, my love 💖
+    </p>
+
+    <div class="gallery">
+      <img src="images/pic1.jpg">
+      <img src="images/pic2.jpg">
+      <img src="images/pic3.jpg">
+      <img src="images/pic4.jpg">
+      <img src="images/pic5.jpg">
+      <img src="images/pic6.jpg">
+      <img src="images/pic7.jpg">
+      <img src="images/pic8.jpg">
+    </div>
+
+    <button id="revealBtn" onclick="revealSurprise()">💝 Tap to Reveal Your Surprise</button>
+
+    <div id="surprise" class="hidden">
+      <h2 class="proposal">Doru… will you always be mine? ❤️</h2>
+    </div>
+
+  </div>
+</div>
+
+<!-- 🎊 CONFETTI -->
+<div id="confetti-container"></div>
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

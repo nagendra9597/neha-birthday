@@ -1,0 +1,153 @@
+/* 🌸 RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: linear-gradient(180deg, #ffb3b3, #ffd6d6);
+}
+
+/* 🔐 PASSWORD */
+#lockScreen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+#lockScreen input {
+  padding: 12px;
+  width: 240px;
+  border-radius: 10px;
+  border: 2px solid #ff4d6d;
+}
+
+#lockScreen button {
+  padding: 12px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+#error {
+  color: red;
+}
+
+/* ⏳ COUNTDOWN */
+#countdown-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#timer {
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+/* 🎉 BIRTHDAY */
+.hidden {
+  display: none;
+}
+
+#birthday-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 📦 CONTENT */
+.content {
+  max-width: 900px;
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* 🎂 TITLE */
+.wish {
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* 💖 MESSAGE */
+.love-message {
+  background: rgba(0,0,0,0.35);
+  color: white;
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+/* 🖼️ GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+/* 💝 BUTTON */
+#revealBtn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+/* 💍 SURPRISE */
+.proposal {
+  margin-top: 25px;
+  color: white;
+  font-size: 2rem;
+}
+
+/* 🎊 CONFETTI */
+#confetti-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.confetti {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  from { transform: translateY(-10px) rotate(0deg); }
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+/* 🔒 Lock scrolling before birthday */
+.no-scroll {
+  overflow: hidden;
+  height: 100vh;
+}
